@@ -35,6 +35,6 @@ shared_ptr<list<int>> p2; // shared_ptr that can point at a list of ints
 if (p1 && p1->empty())
     *p1 = "hi";  // if so, dereference p1 to assign a new value to that string
 ```
-![](https://drive.google.com/file/d/1BZ2wQ7_iIJ2Oiqb5Apk9ntDMbwmtRjgP/view?usp=sharing)
+![Image of method](https://drive.google.com/file/d/1BZ2wQ7_iIJ2Oiqb5Apk9ntDMbwmtRjgP/view?usp=sharing)
 ## `unique_ptr`
 *  “owns” the object to which it points.
