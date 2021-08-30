@@ -36,5 +36,6 @@ if (p1 && p1->empty())
     *p1 = "hi";  // if so, dereference p1 to assign a new value to that string
 ```
 ![Image of method](https://drive.google.com/file/d/1BZ2wQ7_iIJ2Oiqb5Apk9ntDMbwmtRjgP/view?usp=sharing)
+![](<iframe src="https://drive.google.com/file/d/1BZ2wQ7_iIJ2Oiqb5Apk9ntDMbwmtRjgP/preview" width="640" height="480" allow="autoplay"></iframe>)
 ## `unique_ptr`
 *  “owns” the object to which it points.
